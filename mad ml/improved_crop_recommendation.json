@@ -1,0 +1,41 @@
+{
+  "input_parameters": {
+    "nitrogen_N": 90,
+    "phosphorus_P": 42,
+    "potassium_K": 43,
+    "temperature_celsius": 20.88,
+    "humidity_percent": 82.0,
+    "pH_level": 6.5,
+    "rainfall_mm": 202.94
+  },
+  "soil_analysis": {
+    "npk_ratio": "90:42:43",
+    "soil_type": "Neutral",
+    "fertility_status": "Medium",
+    "climate": "Moderate"
+  },
+  "top_recommendation": {
+    "crop": "rice",
+    "confidence": 95.75
+  },
+  "total_crops_recommended": 2,
+  "threshold_used": 0.01,
+  "recommended_crops": [
+    {
+      "crop_name": "rice",
+      "confidence": 95.75,
+      "season": "Kharif/Rabi",
+      "growth_period": "3-6 months",
+      "expected_yield": "4-6 tons/hectare",
+      "water_requirement": "High"
+    },
+    {
+      "crop_name": "jute",
+      "confidence": 4.25,
+      "season": "Kharif",
+      "growth_period": "4-5 months",
+      "expected_yield": "2-2.5 tons/hectare",
+      "water_requirement": "High"
+    }
+  ]
+}
